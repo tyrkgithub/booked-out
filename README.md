@@ -36,3 +36,40 @@ Players should be able to:
 * Receive immediate visual feedback after every important decision.
 * View a detailed event summary at the end of each game.
 * Improve their strategy over multiple playthroughs by aiming to beat their previous high score.
+
+# User Stories
+
+## Home Screen
+
+* As a player, I want to view a clear introduction to the game so that I understand the objective before playing.
+* As a player, I want to start a new game so that I can begin planning my event.
+* As a player, I want to view the high scores so that I have a goal to beat.
+
+## Starting a New Game
+
+* As a player, I want to be assigned a random event date so that each playthrough feels unique.
+* As a player, I want to begin each game with the same amount of Booking Credits so that every game starts fairly.
+
+## Venue Selection
+
+* As a player, I want to choose from a random selection of available venues so that every game presents different strategic choices.
+* As a player, I want to view each venue's capacity, hire cost and available set slots so that I can make an informed decision before booking.
+
+## Artist Booking
+
+* As a player, I want to browse available Drum & Bass artists so that I can build my event lineup.
+* As a player, I want unavailable artists to be clearly identified so that I know which artists cannot be booked.
+* As a player, I want Booking Credits to decrease whenever I book an artist so that I can keep track of my remaining resources.
+* As a player, I want my booked artists to be displayed within my event lineup so that I can easily review my choices.
+
+## Ticket Pricing
+
+* As a player, I want to choose my own ticket price so that I can influence attendance and maximise revenue.
+* As a player, I want to receive feedback on how my ticket price affects the success of my event.
+
+## Event Results
+
+* As a player, I want to view a summary of my completed event so that I can see the outcome of my decisions.
+* As a player, I want my final score to be calculated based on how efficiently I managed my Booking Credits.
+* As a player, I want my highest score to be saved so that I have a reason to replay the game and improve my performance.
+
